@@ -1,0 +1,20 @@
+# 실기 준비
+
+<https://www.kaggle.com/datasets/agileteam/bigdatacertificationkr>
+
+## 환경준비
+
+
+## 관련 기술
+
+### 파이썬 / 테디노트
+
+- 파이썬 입문 강의(무료) : https://youtu.be/dpwTOQri42s
+- 파이썬 전자책(무료) : https://wikidocs.net/book/6708
+
+### 판다스
+
+- 판다스 전자책(무료) : https://wikidocs.net/book/4639
+
+
+
